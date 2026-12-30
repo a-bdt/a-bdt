@@ -1,75 +1,33 @@
 <div align="center">
+  <img src="assets/abdt-studio-logo-v0.2.png" alt="abdt" width="180">
 
-# ABDT
+  <h1>Independent Software Development</h1>
 
-Independent software development from Lower Bavaria, Germany.
+  <p>Independent software development from Lower Bavaria, Germany.</p>
 
+  <p><a href="https://abdt.eu/">Website auf Deutsch</a> · <a href="https://abdt.eu/en.html">Website in English</a></p>
 </div>
 
----
+## Our approach
 
-## Our Philosophy
-
-We develop software that provides real value in everyday life.
-Privacy, usability and control over personal data are at the
-heart of everything we do.
-
-Our guiding principles:
+We develop software for everyday use. Privacy, usability and control over personal data guide our work.
 
 - Privacy by design
 - Local data processing wherever possible
 - Avoiding unnecessary cloud dependencies
-- Transparency and understandable functionality
-- Practical, real-world software development
+- Transparent, understandable features
+- Software for practical needs
 
----
+## Projects
 
-## Our Current Project
+- [HealthBridge](https://github.com/a-bdt/HealthBridge) helps transfer nutrition data to Health Connect and organise appointments in the Android calendar. You review the preview before saving.
+- [uplAIvel](https://github.com/a-bdt/uplAIvel-public) is an Android prototype for opening ChatGPT with a custom wake phrase.
+- **Cabantry** is a concept for keeping track of food supplies, medicines and emergency equipment.
 
-<div align="center">
+## Contact
 
-<img src="assets/healthbridge-logo.png"
-     alt="HealthBridge Logo" width="180">
+We welcome technical suggestions and collaboration with other developers.
 
-### HealthBridge
-
-**Your health. Your data. Your control.**
-
-</div>
-
-HealthBridge is a mobile application designed to bridge
-the gaps between existing health applications and data sources.
-
-Our goal is to make health data more useful without
-compromising users' control over their own data.
-
-The name reflects our mission: HealthBridge serves as a
-bridge between existing systems, not as a replacement for them.
-
-**Project status:** Under development and real-world testing.
-
----
-
-## Exchange & Collaboration
-
-We welcome constructive dialogue, technical suggestions
-and collaboration with other developers. Connecting with
-developers of existing health applications is particularly
-important to us.
-
-**HealthBridge is designed to complement existing solutions,
-not to compete with them.**
-
----
-
-## Social Media
-
-Instagram: [@healthbridge.app](https://www.instagram.com/healthbridge.app/)
-
----
-
-<div align="center">
-
-*ABDT – Software development from Lower Bavaria.*
-
-</div>
+- [Email](mailto:info@abdt.eu)
+- [Instagram](https://www.instagram.com/by.abdt/)
+- [YouTube](https://www.youtube.com/channel/UCKS_o5iiruZNt-edYpU_RwA)
