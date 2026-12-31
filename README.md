@@ -20,8 +20,8 @@ We develop software for everyday use. Privacy, usability and control over person
 
 ## Projects
 
-- [HealthBridge](https://github.com/a-bdt/HealthBridge) helps transfer nutrition data to Health Connect and organise appointments in the Android calendar. You review the preview before saving.
-- [uplAIvel](https://github.com/a-bdt/uplAIvel-public) is an Android prototype for opening ChatGPT with a custom wake phrase.
+- [HealthBridge](https://github.com/byabdt/HealthBridge) helps transfer nutrition data to Health Connect and organise appointments in the Android calendar. You review the preview before saving.
+- [uplAIvel](https://github.com/byabdt/uplAIvel-public) is an Android prototype for opening ChatGPT with a custom wake phrase.
 - **Cabantry** is a concept for keeping track of food supplies, medicines and emergency equipment.
 
 ## Contact
