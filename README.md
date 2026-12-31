@@ -1,9 +1,9 @@
 <div align="center">
   <img src="assets/abdt-studio-logo-v0.2.png" alt="abdt" width="180">
 
-  <h1>Independent Software Development</h1>
+  <h1>Digitale Werkzeuge</h1>
 
-  <p>Independent software development from Lower Bavaria, Germany.</p>
+  <p>Digital tools from Lower Bavaria, Germany.</p>
 
   <p><a href="https://abdt.eu/">Website auf Deutsch</a> · <a href="https://abdt.eu/en.html">Website in English</a></p>
 </div>
